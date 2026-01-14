@@ -1,0 +1,18 @@
+# audio
+*.wav
+# build outputs
+build/
+Debug/
+Release/
+AEC_speex_v4/Debug/
+AEC_speex_v4/Release/
+# VS junk
+.vs/
+*.sdf
+*.suo
+*.ncb
+
+# objects/binaries
+*.o
+*.obj
+*.exe
